@@ -1,0 +1,7 @@
+Student Name: Anagha R S
+Roll Number: 21XYZ123
+Department: Mechanical Engineering
+Experiment Title: Vibration Analysis
+Aim: To study vibration patterns
+Procedure: Step by step description
+Result: Observations here
